@@ -20,10 +20,3 @@ High-level modules depend on abstractions, not low-level implementations.
 
 - Shared types define the contract. Each app implements the contract with its own platform specifics.
 - Never import app-specific code from the shared package.
-
-## Anti-patterns
-
-- `new ConcreteClass()` in business logic.
-- Components importing API clients or `fetch` directly.
-- Business logic reading environment variables with `process.env.X`.
-- Shared package depending on a specific app's implementation.
