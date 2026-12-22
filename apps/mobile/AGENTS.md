@@ -1,5 +1,5 @@
 <!-- Scope: apps/mobile — Expo 54 + React Native + React Query -->
-<!-- Source: .claude/rules/{srp,ocp,isp,dip,lsp}.md (Frontend sections) -->
+<!-- Related: .claude/rules/{srp,ocp,isp,dip,lsp}.md -->
 
 # Mobile App Agent Rules
 

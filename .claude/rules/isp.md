@@ -13,6 +13,6 @@ No client should depend on interfaces it does not use.
 - Export granular types, not monolithic barrel files.
 - If a mobile client only needs `GamePin` type, it shouldn't import the entire `game.types.ts` with admin-only types.
 
-## Rules kept from trimmed sections
+## Frontend
 
 - Context providers should be scoped — don't put all app state into one provider.

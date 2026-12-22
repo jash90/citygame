@@ -1,5 +1,5 @@
 <!-- Scope: apps/admin — Next.js 15 + React 19 + Tailwind v4 -->
-<!-- Source: .claude/rules/{srp,ocp,isp,dip,lsp}.md (Frontend sections) -->
+<!-- Related: .claude/rules/{srp,ocp,isp,dip,lsp}.md -->
 
 # Admin Panel Agent Rules
 

@@ -14,6 +14,6 @@ Software entities are open for extension, closed for modification.
 - Feature variations through config/env, not code branches.
 - New environments = new `.env` file, not if/else on `NODE_ENV`.
 
-## Rules kept from trimmed sections
+## Frontend
 
 - Extend components through props and composition — don't fork base components.
